@@ -1,4 +1,4 @@
-<p align="center"><a href="https://pavereditor.com" target="_blank"><img src="resources/svgs/logo.svg" width="320" alt="Paver Logo"></a></p>
+<p align="center"><a href="https://github.com/jeffreyvr/paver" target="_blank"><img src="resources/svgs/logo.svg" width="320" alt="Paver Logo"></a></p>
 
 <p align="center">
 <a href="https://packagist.org/packages/jeffreyvanrossum/paver-for-wordpress"><img src="https://img.shields.io/packagist/dt/jeffreyvanrossum/paver-for-wordpress" alt="Total Downloads"></a>
@@ -10,7 +10,7 @@
 
 Paver Editor is a drag and drop based block editor (or page builder).
 
-For detailed instructions on how to use the editor in WordPress, see the [documentation](https://pavereditor.com/docs).
+For detailed instructions on how to use the editor in WordPress, see the [documentation](https://github.com/jeffreyvr/paver/blob/main/docs/beta/wordpress-introduction.md).
 
 ## Roadmap
 
